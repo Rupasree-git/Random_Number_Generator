@@ -1,0 +1,18 @@
+#parent{
+    background-color: black;
+    color: aliceblue;
+}
+body{
+    background-color: black;
+}
+#parent{
+    
+    margin-top: 20%;
+    margin-left: 25%;
+}
+h1{
+    font-size: 60px;
+}
+#Generate{
+    margin-left: 30%;
+}
